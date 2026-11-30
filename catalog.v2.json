@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "sourceRevision": "429cd8b4c7ef134c263c1c10bc2be696099f7bd1",
+  "sourceRevision": "5356d579d791dae1945998b22f528676e9c864f6",
   "repository": {
     "rawBase": "https://raw.githubusercontent.com/GE-Union/CourseBank"
   },
@@ -409,6 +409,15 @@
           "name": "Mathematics 2",
           "description": "Takes math to the next level with differential equations, infinite series, and Fourier series. You’ll learn how to solve complex systems, test stability, and approximate functions.",
           "files": [
+            {
+              "filename": "Brushup_2026-a-Ayman_Ali.pdf",
+              "path": "rest-of-obligatory-courses/maths2/Brushup_2026-a-Ayman_Ali.pdf",
+              "title": "Brushup 2026",
+              "author": "Ayman Ali",
+              "extension": "PDF",
+              "mediaType": "application/pdf",
+              "bytes": 13892733
+            },
             {
               "filename": "Notes-a-Olgierd_Janik.pdf",
               "path": "rest-of-obligatory-courses/maths2/Notes-a-Olgierd_Janik.pdf",
